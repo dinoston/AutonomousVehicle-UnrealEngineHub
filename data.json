@@ -1,87 +1,87 @@
 {
-  "updated": "2026-11-30 09:37 UTC",
-  "updated_kst": "2026-11-30 18:37 KST",
+  "updated": "2026-12-01 17:09 UTC",
+  "updated_kst": "2026-12-02 02:09 KST",
   "stocks": {
     "TSLA": {
-      "price": 400.0,
-      "change_pct": 3.98,
+      "price": 423.74,
+      "change_pct": 5.94,
       "currency": "USD",
       "name": "Tesla",
       "flag": "🇺🇸"
     },
     "NVDA": {
-      "price": 150.49,
-      "change_pct": -3.15,
+      "price": 157.28,
+      "change_pct": 4.52,
       "currency": "USD",
       "name": "NVIDIA",
       "flag": "🇺🇸"
     },
     "TM": {
-      "price": 215.01,
-      "change_pct": 2.4,
+      "price": 214.13,
+      "change_pct": -0.41,
       "currency": "USD",
       "name": "Toyota",
       "flag": "🇯🇵"
     },
     "BYDDF": {
-      "price": 7.59,
-      "change_pct": -2.32,
+      "price": 7.58,
+      "change_pct": -0.13,
       "currency": "USD",
       "name": "BYD",
       "flag": "🇨🇳"
     },
     "MBG.DE": {
-      "price": 38.84,
-      "change_pct": 0.4,
+      "price": 38.53,
+      "change_pct": -1.08,
       "currency": "EUR",
       "name": "Mercedes",
       "flag": "🇩🇪"
     },
     "BMW.DE": {
-      "price": 58.28,
-      "change_pct": 0.97,
+      "price": 58.18,
+      "change_pct": -0.82,
       "currency": "EUR",
       "name": "BMW",
       "flag": "🇩🇪"
     },
     "GM": {
-      "price": 85.2,
-      "change_pct": 3.5,
+      "price": 85.24,
+      "change_pct": 0.05,
       "currency": "USD",
       "name": "GM",
       "flag": "🇺🇸"
     },
     "F": {
-      "price": 12.33,
-      "change_pct": 3.18,
+      "price": 12.18,
+      "change_pct": -1.26,
       "currency": "USD",
       "name": "Ford",
       "flag": "🇺🇸"
     },
     "MBLY": {
-      "price": 4.48,
-      "change_pct": -4.48,
+      "price": 4.76,
+      "change_pct": 6.25,
       "currency": "USD",
       "name": "Mobileye",
       "flag": "🇺🇸"
     },
     "BIDU": {
-      "price": 63.49,
-      "change_pct": -0.03,
+      "price": 65.25,
+      "change_pct": 2.77,
       "currency": "USD",
       "name": "Baidu",
       "flag": "🇨🇳"
     },
     "VWAGY": {
-      "price": 7.39,
-      "change_pct": 8.36,
+      "price": 7.31,
+      "change_pct": -1.08,
       "currency": "USD",
       "name": "Volkswagen",
       "flag": "🇩🇪"
     },
     "HMC": {
-      "price": 33.74,
-      "change_pct": 2.06,
+      "price": 34.24,
+      "change_pct": 1.48,
       "currency": "USD",
       "name": "Honda",
       "flag": "🇯🇵"
