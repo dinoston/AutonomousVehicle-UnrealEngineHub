@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06 08:39 UTC",
-  "updated_kst": "2026-12-06 17:39 KST",
+  "updated": "2026-12-07 09:36 UTC",
+  "updated_kst": "2026-12-07 18:36 KST",
   "stocks": {
     "TSLA": {
       "price": 410.65,
@@ -31,15 +31,15 @@
       "flag": "🇨🇳"
     },
     "MBG.DE": {
-      "price": 37.48,
-      "change_pct": -1.87,
+      "price": 37.82,
+      "change_pct": 1.57,
       "currency": "EUR",
       "name": "Mercedes",
       "flag": "🇩🇪"
     },
     "BMW.DE": {
-      "price": 57.4,
-      "change_pct": -0.69,
+      "price": 58.06,
+      "change_pct": 2.72,
       "currency": "EUR",
       "name": "BMW",
       "flag": "🇩🇪"
