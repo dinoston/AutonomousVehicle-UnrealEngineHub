@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-31 07:47 UTC",
-  "updated_kst": "2026-12-31 16:47 KST",
+  "updated": "2027-01-01 07:57 UTC",
+  "updated_kst": "2027-01-01 16:57 KST",
   "stocks": {
     "TSLA": {
-      "price": 387.54,
-      "change_pct": 0.44,
+      "price": 389.99,
+      "change_pct": 1.5,
       "currency": "USD",
       "name": "Tesla",
       "flag": "🇺🇸"
     },
     "NVDA": {
-      "price": 136.67,
-      "change_pct": -3.65,
+      "price": 134.85,
+      "change_pct": -3.75,
       "currency": "USD",
       "name": "NVIDIA",
       "flag": "🇺🇸"
     },
     "TM": {
-      "price": 222.43,
-      "change_pct": 1.53,
+      "price": 222.23,
+      "change_pct": 1.08,
       "currency": "USD",
       "name": "Toyota",
       "flag": "🇯🇵"
     },
     "BYDDF": {
-      "price": 7.45,
-      "change_pct": 5.67,
+      "price": 7.52,
+      "change_pct": 3.01,
       "currency": "USD",
       "name": "BYD",
       "flag": "🇨🇳"
@@ -45,43 +45,43 @@
       "flag": "🇩🇪"
     },
     "GM": {
-      "price": 90.63,
-      "change_pct": -0.22,
+      "price": 90.31,
+      "change_pct": -0.34,
       "currency": "USD",
       "name": "GM",
       "flag": "🇺🇸"
     },
     "F": {
-      "price": 12.43,
-      "change_pct": -0.96,
+      "price": 12.39,
+      "change_pct": -1.04,
       "currency": "USD",
       "name": "Ford",
       "flag": "🇺🇸"
     },
     "MBLY": {
       "price": 4.58,
-      "change_pct": -5.95,
+      "change_pct": -3.68,
       "currency": "USD",
       "name": "Mobileye",
       "flag": "🇺🇸"
     },
     "BIDU": {
-      "price": 58.55,
-      "change_pct": -3.86,
+      "price": 58.01,
+      "change_pct": -2.32,
       "currency": "USD",
       "name": "Baidu",
       "flag": "🇨🇳"
     },
     "VWAGY": {
-      "price": 7.22,
-      "change_pct": 0.14,
+      "price": 7.19,
+      "change_pct": -0.55,
       "currency": "USD",
       "name": "Volkswagen",
       "flag": "🇩🇪"
     },
     "HMC": {
-      "price": 35.53,
-      "change_pct": 1.49,
+      "price": 35.5,
+      "change_pct": 1.52,
       "currency": "USD",
       "name": "Honda",
       "flag": "🇯🇵"
